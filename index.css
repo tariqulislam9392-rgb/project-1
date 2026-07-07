@@ -1,0 +1,17 @@
+
+
+.drink-card:hover {
+    
+    box-shadow: 0 10px 20px rgba(0, 0, 0, 0.15);
+}
+
+.drink-img {
+    height: 220px;
+    object-fit: cover;
+}
+
+#selected-list .list-group-item {
+    font-weight: 500;
+    color: #495057;
+    border-bottom: 1px solid #f1f3f5;
+}

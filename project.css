@@ -1,0 +1,38 @@
+.main-container{
+    display: flex;
+    justify-content: space-around;
+    padding: 20px;
+}
+.cart-container{
+    width: 30%;
+    box-shadow: 5px 5px 5px 5px gray;
+    margin: auto;
+    text-align: center;
+    position: fixed;
+    top: 0px;
+    right: 0px;
+    background-color: blue;
+    border-radius: 15px;
+    color: aliceblue;
+    
+}
+.product-container{
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 15px;
+    width: 100%;
+    margin: auto;
+    text-align: center;
+}
+.cart{
+    border: 1px solid gray;
+    padding: 10px;
+}
+.cart-img{
+    width: 20%;
+}
+.add-to-cart-price{
+    display: flex;
+    justify-content: space-around;
+}

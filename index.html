@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cocktail Bar Project</title>
+    <link rel="stylesheet" href="bootstrap-5.3.8-dist/css/bootstrap.min.css">
+    <link rel="stylesheet" href="index.css">
+</head>
+
+<body class="bg-light">
+
+    <nav class="navbar navbar-dark bg-dark sticky-top shadow-sm mb-4">
+        <div class="container py-2">
+            <a class="navbar-brand fw-bold fs-3 text-warning" href="#">CocktailHub</a>
+            <div class="d-flex" role="search">
+                <input id="search-input" class="form-control me-2 rounded-pill shadow-sm" type="search" placeholder="Search drinks (e.g., margarita)" aria-label="Search">
+                <button id="search-btn" class="btn btn-warning rounded-pill px-4 fw-bold shadow-sm" type="button">Search</button>
+            </div>
+        </div>
+    </nav>
+
+    <main class="container">
+        <div class="row g-4">
+            
+            <div class="col-lg-8">
+                <h3 class="mb-3 fw-bold text-secondary">Available Drinks</h3>
+                <div id="drinks-container" class="row row-cols-1 row-cols-md-2 g-4">
+                    </div>
+            </div>
+
+            <div class="col-lg-4">
+                <div class="card position-sticky shadow-sm rounded-3 border-0 p-3" style="top: 90px;">
+                    <div class="card-body">
+                        <h4 class="card-title fw-bold text-center border-bottom pb-3">
+                            Selected Group 
+                            <span id="drink-count" class="badge bg-warning text-dark rounded-circle ms-2">0</span>
+                        </h4>
+                        <ul id="selected-list" class="list-group list-group-flush mt-3">
+                            </ul>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </main>
+
+    <div class="modal fade" id="drinkDetailsModal" tabindex="-1" aria-labelledby="modalTitle" aria-hidden="true">
+        <div class="modal-dialog modal-dialog-centered modal-lg">
+            <div class="modal-content border-0 shadow-lg">
+                <div class="modal-header bg-dark text-white">
+                    <h5 class="modal-title fw-bold" id="modalTitle">Drink Title</h5>
+                    <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Close"></button>
+                </div>
+                <div id="modal-body-content" class="modal-body p-4">
+                    </div>
+                <div class="modal-footer bg-light">
+                    <button type="button" class="btn btn-secondary px-4" data-bs-dismiss="modal">Close</button>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="bootstrap-5.3.8-dist/js/bootstrap.bundle.min.js"></script>
+    <script src="index.js"></script>
+</body>
+
+</html>
