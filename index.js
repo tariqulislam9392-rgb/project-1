@@ -66,8 +66,8 @@ function displayDrinks(drinks) {
                         <strong>Instructions:</strong> ${shortInstruction}
                     </p>
                     <div class="mt-3 d-flex gap-2">
-                        <button onclick="addToGroup('${drink.strDrink.replace(/'/g, "\\'")}')" 
-                        class="btn btn-sm btn-outline-dark fw-bold w-50 py-2">Add to group</button>
+                        <button onclick="addTocart('${drink.strDrink.replace(/'/g, "\\'")}')" 
+                        class="btn btn-sm btn-outline-dark fw-bold w-50 py-2">Add to cart</button>
                         <button onclick="showDetails('${drink.idDrink}')" 
                         class="btn btn-sm btn-warning fw-bold w-50 py-2">Details</button>
                     </div>
@@ -79,7 +79,7 @@ function displayDrinks(drinks) {
 }
 const selectedList = document.getElementById('selected-list');
 
-function addToGroup(drinkName) {
+function addTocart(drinkName) {
     if (selectedDrinksCount >= maxDrinksLimit) {
         alert(`Warning: You cannot add more than ${maxDrinksLimit} drinks to a group!`);
         return;
